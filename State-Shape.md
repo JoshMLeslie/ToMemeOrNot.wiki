@@ -4,23 +4,26 @@
     posts: {
       1: {
         id: 1, 
-        body: "somethingAboutAmeme",
+        title: "somethingAboutAmeme",
         author_id: 1,
         upvotes: 121,
         downvotes: 20,
+        body: "I guess this is a body."
       },
       2: {
         id: 2,
-        body: "somethingAboutPotatoes",
+        title: "somethingAboutPotatoes",
         author_id: 3,
         upvotes: 11,
         downvotes: 0,
+        body: "I guess this is a body."
       },
       3: {
         id: 3,
-        body: "whyIsItSoHotOut",
+        title: "whyIsItSoHotOut",
         author_id: 57,
         upvotes: 12,
+        body: "I guess this is a body."
         downvotes: 100,
       }
     },

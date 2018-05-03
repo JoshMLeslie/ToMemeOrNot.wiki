@@ -38,7 +38,7 @@ author_id	    integer	     not null, foreign key (to user), indexed
 ### Comments
 ```
 id	            integer	     not null, primary key
-body                varchar(255)        not null
+body                varchar(255)     not null
 
 author_id           integer	     not null, foreign key (to user), indexed
 post_id             integer	     not null, foreign key (to post), indexed

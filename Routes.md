@@ -5,8 +5,9 @@
 / - homepage
 
 /users/:userId - user profile
-/posts/new - create a post
+/users/:userId/edit
 
+/posts/new - create a post
 /posts/:postId - post show
 /posts/:postId/edit - update a post
 ```

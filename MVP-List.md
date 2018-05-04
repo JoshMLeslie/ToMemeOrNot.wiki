@@ -15,11 +15,11 @@
 * Each meme displays its total up/downvotes
 
 **5. Dashboard / Profile (04/11/2018, 1 day)**
-* Users have a private dashboard of other user's chirps
-* Users have a public profile of their own chirps
+* Users have a private dashboard of their own memes / comments
+* Users have a public profile of their memes
 
 **6. Search Users (04/12/2018, 1 day)**
-Users can search for other users through text to see that user's profile
+Users can search for other users
 
 **7. Production README (04/13/2018, 0.5 days)**
 

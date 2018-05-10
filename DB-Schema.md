@@ -42,7 +42,6 @@ session_token	    string	     not null, indexed, unique
 ### Posts
 ```
 id	            integer	     not null, primary key
-image_id	    integer	     not null
 body                varchar(255)	      
 title               varchar(140)     not null
 
